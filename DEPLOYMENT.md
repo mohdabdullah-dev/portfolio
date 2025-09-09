@@ -1,16 +1,18 @@
 # 🚀 Portfolio Deployment Guide
 
 ## Live Website
-Once deployed, your portfolio will be available at:
-`https://YOUR_USERNAME.github.io/REPOSITORY_NAME`
+Your portfolio is live at:
+🌐 **https://mohdabdullah-dev.github.io/portfolio**
 
 ## Quick Deployment Steps
 
 ### 1. Push to GitHub
 ```bash
-git remote add origin https://github.com/YOUR_USERNAME/REPOSITORY_NAME.git
+git remote add origin https://github.com/mohdabdullah-dev/portfolio.git
 git push -u origin main
 ```
+
+✅ **Already completed!** Your code is now on GitHub.
 
 ### 2. Enable GitHub Pages
 1. Go to your repository on GitHub
